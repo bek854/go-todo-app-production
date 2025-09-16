@@ -1,0 +1,6 @@
+app
+*.exe
+vendor/
+.vscode/
+.idea/
+.DS_Store
